@@ -3,7 +3,7 @@ The following is the output of a diff between the scansions that I extracted fro
 There are only a handful of changes -- I have not calculated the figures but the accuracy is clearly very very high -- high enough that I wonder how these handful of issues slipped past.
 
 
-https://github.com/gregorycrane/Homerica/blob/master/tlg0012.tlg002.meter.tsv
+The full results in a tab-separated file are at https://github.com/gregorycrane/Homerica/blob/master/tlg0012.tlg002.meter.tsv
 ~~~
 1518c1512
 < tlg002:1.216	ἑὸν	12	13	short-ἑ-long-ὸν
