@@ -1,0 +1,1 @@
+This repository contains work-in-progress on creating machine actionable resources for the study of Homeric Epic. The materials here are as-is and reflect many different stages of development.
