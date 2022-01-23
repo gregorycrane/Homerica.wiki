@@ -4,6 +4,8 @@ There seems to have been some sort of issue with Iliad 16, as if it had escaped 
 
 The corrections only emphasize to me how accurate the overall results in Hypotactic.com are and how much we owe David Chamberlain for his CC'licensed work.
 
+The full results in a tab-separated file are at https://github.com/gregorycrane/Homerica/blob/master/tlg0012.tlg001.meter.tsv. 
+
 ~~~
 30580c30574
 < tlg001:7.409	κατατεθνηώτων	15	24	short-κα-short-τα-long-τε-long-θνη-long-ώ-long-των
