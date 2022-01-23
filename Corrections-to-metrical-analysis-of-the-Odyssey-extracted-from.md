@@ -1,4 +1,6 @@
 The following is the output of a diff between the scansions that I extracted from https://hypotactic.com/ and the corrections that I made when I was validating the scansions. Validations means here that I checked to see if lines contains  five instances of (long-short-short|long-long) followed by (long-long). Verfication will require checking each line manually.
+
+There are only a handful of changes -- I have not calculated the figures but the accuracy is clearly very very high -- high enough that I wonder how these handful of issues slipped past.
 ~~~
 1518c1512
 < tlg002:1.216	ἑὸν	12	13	short-ἑ-long-ὸν
